@@ -1,0 +1,12 @@
+body { background: #f4f3fb; }
+.topbar { background: #2b1b5a; }
+.topbar .nav-link { color: #cfc7ee; }
+.topbar .nav-link.active { color: #fff; border-bottom: 3px solid #ff7a1a; }
+.btn-primary { --bs-btn-bg: #5b34c9; --bs-btn-border-color: #5b34c9;
+  --bs-btn-hover-bg: #4726a8; --bs-btn-hover-border-color: #4726a8;
+  --bs-btn-active-bg: #4726a8; }
+.panel { background: #fff; border: 1px solid #e0dcf3; border-radius: 8px; padding: 16px; }
+/* Stat boxes shaped like a price tag: one cut corner */
+.tag-card { background: #ff7a1a; color: #fff; border-radius: 12px; padding: 20px;
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 86% 100%, 0 100%); }
+.tag-card.alt { background: #5b34c9; }
